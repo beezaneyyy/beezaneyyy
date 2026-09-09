@@ -1,7 +1,5 @@
 <div align="center">
 
-#BeezDev
-
 ### Dev backend, ocasionalmente culpado de construir coisas que ninguém pediu.
 
 </div>
