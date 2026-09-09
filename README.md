@@ -1,6 +1,6 @@
 <div align="center">
 
-### Dev backend, ocasionalmente culpado de construir coisas que ninguém pediu.
+### Dev backend
 
 </div>
 
@@ -13,7 +13,7 @@ class BeezDev:
 
 ## Sobre
 
-Tenho 19 anos e tô aprendendo engenharia de backend construindo coisas de verdade, não só seguindo curso. A maior parte do que sei veio de pegar um projeto, bater de cara num problema que eu não esperava, e reconstruir do jeito certo na segunda (ou terceira) tentativa. Python é minha base, mas fico puxando outros fios — Java, o lado web, e como IA realmente se encaixa em software de verdade, em vez de ficar só no papo.
+Tenho 19 anos e tô aprendendo engenharia de backend construindo coisas de verdade, não só seguindo curso. A maior parte do que sei veio de pegar um projeto, bater de cara num problema que eu não esperava, e reconstruir do jeito certo na segunda (ou terceira) tentativa. Python é minha base, mas fico puxando outros fios — Java, o lado web.
 
 ## Atualmente
 
@@ -60,7 +60,3 @@ Tenho 19 anos e tô aprendendo engenharia de backend construindo coisas de verda
 **IA / Busca** — APIs, embeddings, busca semântica *(explorando ativamente, ainda sem projeto publicado)*
 
 ---
-
-<div align="center">
-<sub>constrói → quebra → aprende → reconstrói</sub>
-</div>
