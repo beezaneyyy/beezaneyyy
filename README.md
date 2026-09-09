@@ -1,6 +1,6 @@
 <div align="center">
 
-# E aí, eu sou o BeezDev
+#BeezDev
 
 ### Dev backend, ocasionalmente culpado de construir coisas que ninguém pediu.
 
