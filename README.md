@@ -1,66 +1,114 @@
-<div align="center"
+<p align="center">
+<picture>
+<source media="(max-width: 640px)" srcset="assets/cover-small.svg">
+<img src="assets/cover.svg" width="820" alt="Beezaney. A field journal: systems, queues and open doors. This journal belongs to a developer who builds systems, takes them apart to see why they worked, and writes down what broke.">
+</picture>
+</p>
 
-### Dev backend.
+<img align="right" src="assets/about.svg" width="370" alt="Field plate, figure 1. My method as four honeycomb cells in a loop: build in one evening, break every time, learn (the good part), rebuild properly. Below it: while (curious) { rebuild(); }">
 
-</div>
+<h3><img src="assets/label-about.svg" width="430" alt="About me"></h3>
 
-```python
-class BeezDev:
-    cargo = "Dev Backend (Python) — Estagiário"
-    foco  = ["backend", "arquitetura", "design de sistemas"]
-    ciclo = "constrói → quebra → aprende → reconstrói"
-```
+I study Software Engineering in São Paulo and work on backends: APIs, queues, databases, and the quiet agreements between them.
 
-## Sobre
+What I like most is the part nobody sees. What happens when the same message arrives twice, when two people buy the last one, when a payment never comes. Architecture is deciding where each of those rules lives, so you can still change your mind later.
 
-Tenho 19 anos e tô aprendendo engenharia de backend construindo coisas de verdade, não só seguindo curso. A maior parte do que sei veio de pegar um projeto, bater de cara num problema que eu não esperava, e reconstruir do jeito certo na segunda (ou terceira) tentativa. Python é minha base, mas fico puxando outros fios — Java, o lado web.
+I learn by building the real thing, hitting the problem nobody warned me about, and rebuilding it properly on the second try. Sometimes the third.
 
-## Atualmente
+<br clear="all">
 
-- Aprofundando fundamentos de backend & arquitetura — Python, FastAPI
-- Aprendendo Java e o ecossistema Spring
-- Entrando no lado web — React, TypeScript, SQL
-- Explorando IA aplicada a software — APIs, embeddings, busca semântica
-- Vivendo no Linux, mexendo com Docker e um homelab pequeno
+<p align="center"><img src="assets/trail.svg" width="820" alt=""></p>
 
-## Projetos
+<h3><img src="assets/label-adventures.svg" width="430" alt="Current adventures"></h3>
 
-| Projeto | O que faz | Stack |
-|---|---|---|
-| [Curriculum Builder](https://github.com/beezaneyyy/job) | Formulário multi-etapas que gera um currículo em PDF pronto pra imprimir, replicando layout, tipografia e espaçamento de um template de referência. | FastAPI · React/Vite/TS · Tailwind · Playwright · Docker |
-| [US-OS](https://github.com/beezaneyyy/US-OS) | Um ambiente desktop falso que roda no navegador — sequência de boot, janelas arrastáveis, UI própria, sem framework. | HTML · CSS · JavaScript |
-| [fake-e-commerce](https://github.com/beezaneyyy/fake-e-commerce) | Um simulador de loja conectado a uma API pública de produtos fake, com carrinho, login e fluxo de checkout. | JavaScript · HTML · CSS |
-| [preenchedor-excel](https://github.com/beezaneyyy/preenchedor-excel) | GUI desktop que transforma listas em `.txt` numa planilha Excel formatada. | Python · CustomTkinter |
-| [euler](https://github.com/beezaneyyy/euler) | Resolvendo os problemas do Project Euler — matemática e algoritmos, uma força bruta de cada vez. | Python |
+<p align="center">
+<img src="assets/entry-backend.svg" width="450" alt="The engine room (backend). Python is home, Java is the second house. I follow one request all the way down, then ask what happens if it arrives twice."><img src="assets/entry-design.svg" width="362" alt="Floor plans (design). System architecture: deciding which rule lives in which room. No shortcuts through the wall.">
+<img src="assets/entry-events.svg" width="362" alt="Messages in flight (events). Kafka, mostly. Sending is the easy part, order is the hard one."><img src="assets/entry-clojure.svg" width="450" alt="The land of parentheses. Clojure, page one. The brackets already look like honeycomb. Good sign.">
+</p>
 
-*Curriculum Builder é o que eu indicaria primeiro — é o sistema mais completo de ponta a ponta que já construí.*
+<h3><img src="assets/label-projects.svg" width="430" alt="Things I built"></h3>
 
-## Stack
+<a href="https://www.mytcgbr.com/app"><img align="left" src="assets/project-mytcg.svg" width="440" alt="Three hand-drawn trading cards over a ribbon that reads: safe until it arrives"></a>
 
-**Backend**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjMDA3NEJEIiBkPSJNNDcuNjE3IDk4LjEycy00Ljc2NyAyLjc3NCAzLjM5NyAzLjcxYzkuODkyIDEuMTMgMTQuOTQ3Ljk2OCAyNS44NDUtMS4wOTIgMCAwIDIuODcxIDEuNzk1IDYuODczIDMuMzUxLTI0LjQzOSAxMC40Ny01NS4zMDgtLjYwNy0zNi4xMTUtNS45Njl6bS0yLjk4OC0xMy42NjVzLTUuMzQ4IDMuOTU5IDIuODIzIDQuODA1YzEwLjU2NyAxLjA5MSAxOC45MSAxLjE4IDMzLjM1NC0xLjYgMCAwIDEuOTkzIDIuMDI1IDUuMTMyIDMuMTMxLTI5LjU0MiA4LjY0LTYyLjQ0Ni42OC00MS4zMDktNi4zMzZ6Ii8+PHBhdGggZmlsbD0iI0VBMkQyRSIgZD0iTTY5LjgwMiA2MS4yNzFjNi4wMjUgNi45MzUtMS41OCAxMy4xNy0xLjU4IDEzLjE3czE1LjI4OS03Ljg5MSA4LjI2OS0xNy43NzdjLTYuNTU5LTkuMjE1LTExLjU4Ny0xMy43OTIgMTUuNjM1LTI5LjU4IDAgLjAwMS00Mi43MzEgMTAuNjctMjIuMzI0IDM0LjE4N3oiLz48cGF0aCBmaWxsPSIjMDA3NEJEIiBkPSJNMTAyLjEyMyAxMDguMjI5czMuNTI5IDIuOTEtMy44ODggNS4xNTljLTE0LjEwMiA0LjI3Mi01OC43MDYgNS41Ni03MS4wOTQuMTcxLTQuNDUxLTEuOTM4IDMuODk5LTQuNjI1IDYuNTI2LTUuMTkyIDIuNzM5LS41OTMgNC4zMDMtLjQ4NSA0LjMwMy0uNDg1LTQuOTUzLTMuNDg3LTMyLjAxMyA2Ljg1LTEzLjc0MyA5LjgxNSA0OS44MjEgOC4wNzYgOTAuODE3LTMuNjM3IDc3Ljg5Ni05LjQ2OHpNNDkuOTEyIDcwLjI5NHMtMjIuNjg2IDUuMzg5LTguMDMzIDcuMzQ4YzYuMTg4LjgyOCAxOC41MTguNjM4IDMwLjAxMS0uMzI2IDkuMzktLjc4OSAxOC44MTMtMi40NzQgMTguODEzLTIuNDc0cy0zLjMwOCAxLjQxOS01LjcwNCAzLjA1M2MtMjMuMDQyIDYuMDYxLTY3LjU0NCAzLjIzOC01NC43MzEtMi45NTggMTAuODMyLTUuMjM5IDE5LjY0NC00LjY0MyAxOS42NDQtNC42NDN6bTQwLjY5NyAyMi43NDdjMjMuNDIxLTEyLjE2NyAxMi41OTEtMjMuODYgNS4wMzItMjIuMjg1LTEuODQ4LjM4NS0yLjY3Ny43Mi0yLjY3Ny43MnMuNjg4LTEuMDc5IDItMS41NDNjMTQuOTUzLTUuMjU1IDI2LjQ1MSAxNS41MDMtNC44MjMgMjMuNzI1IDAtLjAwMi4zNTktLjMyNy40NjgtLjYxN3oiLz48cGF0aCBmaWxsPSIjRUEyRDJFIiBkPSJNNzYuNDkxIDEuNTg3Uzg5LjQ1OSAxNC41NjMgNjQuMTg4IDM0LjUxYy0yMC4yNjYgMTYuMDA2LTQuNjIxIDI1LjEzLS4wMDcgMzUuNTU5LTExLjgzMS0xMC42NzMtMjAuNTA5LTIwLjA3LTE0LjY4OC0yOC44MTVDNTguMDQxIDI4LjQyIDgxLjcyMiAyMi4xOTUgNzYuNDkxIDEuNTg3eiIvPjxwYXRoIGZpbGw9IiMwMDc0QkQiIGQ9Ik01Mi4yMTQgMTI2LjAyMWMyMi40NzYgMS40MzcgNTctLjggNTcuODE3LTExLjQzNiAwIDAtMS41NzEgNC4wMzItMTguNTc3IDcuMjMxLTE5LjE4NiAzLjYxMi00Mi44NTQgMy4xOTEtNTYuODg3Ljg3NCAwIC4wMDEgMi44NzUgMi4zODEgMTcuNjQ3IDMuMzMxeiIvPjwvc3ZnPg==)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+<br>
 
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+**[MyTCG](https://www.mytcgbr.com/app)** is a marketplace for Pokémon TCG collectors in Brazil, and it's live.
 
-**Banco de dados**
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+People trade card for card, or sell with the payment held until the card arrives. I work on the backend: the API, the business rules and the integrations.
 
-**Infraestrutura**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<samp>FastAPI · PostgreSQL · WebSockets · React · TypeScript · Docker</samp>
 
-**IA / Busca** — APIs, embeddings, busca semântica *(explorando ativamente, ainda sem projeto publicado)*
+[Walk into the market →](https://www.mytcgbr.com/app)<br>
+<sub>The code is private. The shop is open.</sub>
 
----
+<br clear="all">
 
-<div align="center">
-<sub>constrói → quebra → aprende → reconstrói</sub>
-</div>
+<p align="center">
+<picture>
+<source media="(max-width: 640px)" srcset="assets/order-small.svg">
+<img src="assets/order.svg" width="820" alt="The life of an order: listed, reserved, paid, shipped, received, payout. If no payment comes in time, the card goes back on sale. From paid to received, the money waits with the platform and not with the seller.">
+</picture>
+</p>
+
+<a href="https://github.com/beezaneyyy/projeto"><img align="right" src="assets/project-nutrisnap.svg" width="410" alt="A plate with a banana, correctly tagged, next to a crossed-out keyboard labelled: not dinner"></a>
+
+<br>
+
+**[NutriSnap](https://github.com/beezaneyyy/projeto)** takes a photo of your plate, works out what's on it and estimates the calories.
+
+One API owns the login, the rules and the data. A separate Python service only looks at photos, on an internal network. It can be wrong, so the app always asks you to confirm, and it knows a keyboard isn't food.
+
+<samp>Node.js · Express · PostgreSQL · Prisma · FastAPI · CLIP · Expo</samp>
+
+[See what's on the plate →](https://github.com/beezaneyyy/projeto)
+
+<br clear="all">
+
+<a href="https://github.com/beezaneyyy/cam"><img align="left" src="assets/project-airframe.svg" width="420" alt="Blueprint of two tracked hands pinching opposite corners of a floating picture"></a>
+
+<br>
+
+**[Airframe](https://github.com/beezaneyyy/cam)** turns a webcam and two hands into an instrument.
+
+Pinch the air to draw a frame, then bend the video inside it. Other modes cut stickers out of the live image, stretch elastic threads between your fingers, or paint in neon. It all runs locally, on the CPU.
+
+<samp>Python · MediaPipe</samp>
+
+[Wave at it →](https://github.com/beezaneyyy/cam)
+
+<br clear="all">
+
+<a href="https://github.com/beezaneyyy/job/tree/main/curriculum-builder"><img align="right" src="assets/project-curriculum.svg" width="400" alt="A handwritten form becoming a typeset page, with a cheerful bee between them"></a>
+
+<br>
+
+**[Curriculum Builder](https://github.com/beezaneyyy/job/tree/main/curriculum-builder)** takes a multi-step form and gives back a résumé PDF, ready to print.
+
+The fussy part is fidelity. It reproduces the layout, type and spacing of a reference template by rendering HTML through a real browser.
+
+<samp>FastAPI · Playwright · React · TypeScript · Docker</samp>
+
+[See how it prints →](https://github.com/beezaneyyy/job/tree/main/curriculum-builder)
+
+<br clear="all">
+
+> **Loose pages:** [US-OS](https://github.com/beezaneyyy/US-OS), a pretend desktop that boots in your browser. [euler](https://github.com/beezaneyyy/euler), Project Euler one problem at a time. And, now and then, [a game with classmates](https://github.com/beezaneyyy/kaelen).
+
+<h3><img src="assets/label-tools.svg" width="430" alt="What I carry"></h3>
+
+<p align="center">
+<picture>
+<source media="(max-width: 640px)" srcset="assets/tools-small.svg">
+<img src="assets/tools.svg" width="820" alt="A honeycomb of tools. Filled cells are the ones I use. Backend: Python, Java, FastAPI, Spring Boot, Node.js, Kafka, PostgreSQL, MongoDB. Operations: Docker, Linux. Web: React, TypeScript. Still filling: Clojure.">
+</picture>
+</p>
+
+<p align="center">
+<img src="assets/closing-note.svg" width="440" alt="That's as far as the ink goes today. The rest is still being built, broken and rebuilt. If one of these doors looked interesting, come in. Signed, Beezaney."><img src="assets/closing-door.svg" width="372" alt="The bee asleep beside an open, glowing door at night">
+</p>
+
+<p align="center">
+<a href="https://beeezdev.vercel.app/en"><img src="assets/tag-portfolio.svg" width="264" alt="Portfolio: beeezdev.vercel.app"></a>
+<a href="https://github.com/beezaneyyy"><img src="assets/tag-github.svg" width="264" alt="GitHub: @beezaneyyy"></a>
+<a href="https://www.linkedin.com/in/beeezdev/"><img src="assets/tag-linkedin.svg" width="264" alt="LinkedIn: in/beeezdev"></a>
+</p>
